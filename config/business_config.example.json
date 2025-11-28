@@ -1,0 +1,32 @@
+{
+  "fundingpips": {
+    "display_name": "FundingPips",
+    "faq_url": "${FUNDINGPIPS_FAQ_URL}",
+    "faq_selectors": {
+      "question": ".faq-question",
+      "answer": ".faq-answer",
+      "category": "[data-category]"
+    },
+    "response_settings": {
+      "tone": "professional and supportive",
+      "signature": "The FundingPips Team",
+      "values": "Fast payouts, transparent rules, trader success",
+      "auto_approve_threshold": 0.85
+    }
+  },
+  "fundingticks": {
+    "display_name": "FundingTicks",
+    "faq_url": "${FUNDINGTICKS_FAQ_URL}",
+    "faq_selectors": {
+      "question": ".faq-question",
+      "answer": ".faq-answer",
+      "category": "[data-category]"
+    },
+    "response_settings": {
+      "tone": "friendly and encouraging",
+      "signature": "The FundingTicks Team",
+      "values": "Trader education, fair evaluation, community support",
+      "auto_approve_threshold": 0.85
+    }
+  }
+}
